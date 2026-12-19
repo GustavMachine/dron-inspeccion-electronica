@@ -1,0 +1,180 @@
+(kicad_sch
+  (version 20251024)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "3c63eeba-33f9-43e3-a1ce-ad007b5fa145")
+  (paper "A4")
+  (lib_symbols)
+  (sheet
+    (at 25.4 50.8)
+    (size 50.8 25.4)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "3aa813b4-d80c-4cb4-a0e0-27c4bd823793")
+    (property
+      "Sheetname"
+      "Entrada"
+      (at 25.4 50 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property
+      "Sheetfile"
+      "entrada.kicad_sch"
+      (at 25.4 76.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project
+        "placa_integrada"
+        (path
+          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
+          (page "2")))))
+  (sheet
+    (at 88.9 50.8)
+    (size 50.8 25.4)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "62aae07f-3ac0-4cb4-9abf-8f9e5dedff7a")
+    (property
+      "Sheetname"
+      "Rieles"
+      (at 88.9 50 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property
+      "Sheetfile"
+      "rieles.kicad_sch"
+      (at 88.9 76.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project
+        "placa_integrada"
+        (path
+          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
+          (page "3")))))
+  (sheet
+    (at 152.4 50.8)
+    (size 50.8 25.4)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "80697a27-0e5d-4937-85b1-75980fdc8af5")
+    (property
+      "Sheetname"
+      "Gases"
+      (at 152.4 50 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property
+      "Sheetfile"
+      "gases.kicad_sch"
+      (at 152.4 76.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project
+        "placa_integrada"
+        (path
+          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
+          (page "4")))))
+  (sheet
+    (at 215.9 50.8)
+    (size 50.8 25.4)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "fa5b9149-321c-43f9-8795-02a1cc353561")
+    (property
+      "Sheetname"
+      "Estroboscopio"
+      (at 215.9 50 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property
+      "Sheetfile"
+      "estroboscopio.kicad_sch"
+      (at 215.9 76.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project
+        "placa_integrada"
+        (path
+          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
+          (page "5")))))
+  (sheet
+    (at 279.4 50.8)
+    (size 50.8 25.4)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid))
+    (fill
+      (color 0 0 0 0))
+    (uuid "4cdf34c3-18f7-4d60-a53c-55db4b7dbb80")
+    (property
+      "Sheetname"
+      "MCU"
+      (at 279.4 50 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left bottom)))
+    (property
+      "Sheetfile"
+      "mcu.kicad_sch"
+      (at 279.4 76.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project
+        "placa_integrada"
+        (path
+          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
+          (page "6")))))
+  (text
+    "Placa integrada del dron: entrada 6S, rieles, gases, estroboscopio y MCU"
+    (exclude_from_sim no)
+    (at 25.4 30 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "f4507c15-1a01-4210-8348-4c7613998c62"))
+  (sheet_instances
+    (path
+      "/"
+      (page "1"))))
