@@ -1,0 +1,669 @@
+(kicad_sch (version 20251024) (generator "eeschema") (generator_version "10.0") (uuid "1d701a5f-dfbe-5c2c-967a-2d6c75113986") (paper "A4")
+(title_block (title "Conversores de voltaje a número") (date "2026-12-19") (rev "2") (comment 1 "Rediseño 2026 asistido por IA. Placa no fabricada ni probada."))
+(lib_symbols (symbol
+      "Analog_ADC:ADS1115IDGS"
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "U"
+        (at 2.54 13.97 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "ADS1115IDGS"
+        (at 7.62 11.43 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+        (at 0 -12.7 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        "http://www.ti.com/lit/ds/symlink/ads1113.pdf"
+        (at -1.27 -22.86 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        "Ultra-Small, Low-Power, I2C-Compatible, 860-SPS, 16-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator, VSSOP-10"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "16 bit 4 channel I2C ADC"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "TSSOP*3x3mm*P0.5mm*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "ADS1115IDGS_0_1"
+        (rectangle
+          (start -7.62 10.16)
+          (end 7.62 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol
+        "ADS1115IDGS_1_1"
+        (pin
+          input
+          line
+          (at 10.16 -5.08 180)
+          (length 2.54)
+          (name
+            "ADDR"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          output
+          line
+          (at 10.16 5.08 180)
+          (length 2.54)
+          (name
+            "ALERT/RDY"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          power_in
+          line
+          (at 0 -10.16 90)
+          (length 2.54)
+          (name
+            "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          input
+          line
+          (at -10.16 2.54 0)
+          (length 2.54)
+          (name
+            "AIN0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          input
+          line
+          (at -10.16 0 0)
+          (length 2.54)
+          (name
+            "AIN1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          input
+          line
+          (at -10.16 -2.54 0)
+          (length 2.54)
+          (name
+            "AIN2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          input
+          line
+          (at -10.16 -5.08 0)
+          (length 2.54)
+          (name
+            "AIN3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          power_in
+          line
+          (at 0 12.7 270)
+          (length 2.54)
+          (name
+            "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          bidirectional
+          line
+          (at 10.16 -2.54 180)
+          (length 2.54)
+          (name
+            "SDA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          input
+          line
+          (at 10.16 0 180)
+          (length 2.54)
+          (name
+            "SCL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "10"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+(symbol
+      "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Value"
+        "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property
+        "Footprint"
+        ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_fp_filters"
+        "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "C_1_1"
+        (pin
+          passive
+          line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin
+          passive
+          line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+(symbol "power:+3V3"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol
+      "power:GND"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property
+        "Reference"
+        "#PWR"
+        (at 0 -6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Value"
+        "GND"
+        (at 0 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Footprint"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Datasheet"
+        ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "Description"
+        "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property
+        "ki_keywords"
+        "global power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol
+        "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol
+        "GND_1_1"
+        (pin
+          power_in
+          line
+          (at 0 0 270)
+          (length 0)
+          (name
+            ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number
+            "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+(rectangle (start 12.7 100.33) (end 284.48 162.56) (stroke (width 0.25) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "098f746e-4f4f-56be-92b6-e972b4daff7b"))
+(rectangle (start 12.7 35.56) (end 284.48 97.79) (stroke (width 0.25) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "d277036d-5e00-5520-82e1-3e8b7049c179"))
+(text "Conversores de voltaje a número" (exclude_from_sim no) (at 12.7 20.828 0) (effects (font (size 4.6 4.6) (bold yes) ) (justify left bottom)) (uuid "5cf737c5-45fb-5997-b12b-17c14b7dbc3c"))
+(text "Miden los voltajes de los sensores de CO y H2S con 16 bits y los envían por I2C." (exclude_from_sim no) (at 12.7 29.464 0) (effects (font (size 2.4 2.4)  ) (justify left bottom)) (uuid "f8f69053-f90f-5e12-a9dd-5d26c2bce1db"))
+(text "Conversor de CO" (exclude_from_sim no) (at 14.732 40.64 0) (effects (font (size 2.7 2.7) (bold yes) ) (justify left bottom)) (uuid "7091a98d-c380-52d2-971f-aea1e82b4b96"))
+(symbol (lib_id "Analog_ADC:ADS1115IDGS") (at 106.68 68.58 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5586a83d-94f1-5144-b838-6700604bdb3b") (property "Reference" "U313" (at 117.856 57.658 0)  (effects (font (size 1.6 1.6)) )) (property "Value" "ADS1115 (0x48)" (at 93.472 81.28 0)  (effects (font (size 1.6 1.6)) )) (property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm" (at 106.68 68.58 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Datasheet" "" (at 106.68 68.58 0) (hide yes) (effects (font (size 1.6 1.6)) )) (pin "1" (uuid "4220ac21-9f76-5342-96dd-6b2ca71fd772")) (pin "2" (uuid "1b938b38-dfd7-5340-9ca9-d37186e20227")) (pin "3" (uuid "cad4c028-8734-5882-9c19-765154412229")) (pin "4" (uuid "155a22dd-e09c-541e-a19c-c3d230fbe62f")) (pin "5" (uuid "1a714767-a76c-5f24-bc12-e7b9a8d020d7")) (pin "6" (uuid "180709b3-6c54-5563-bd1c-d1ca48f10984")) (pin "7" (uuid "82d332de-c4cc-56bc-938f-25d942db4cd7")) (pin "8" (uuid "e17e5e9e-382f-5188-ace1-582b64bcf72e")) (pin "9" (uuid "095cb262-24fc-5159-9570-4ed342e2d476")) (pin "10" (uuid "ea09efbd-723d-5095-a011-cf0a3d890728")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "U313") (unit 1)))))
+(symbol (lib_id "power:+3V3") (at 106.68 55.88 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2fb52179-3843-5c08-836c-063a60eadc55") (property "Reference" "#PWR013" (at 106.68 52.578 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Value" "3V3_ANA" (at 106.68 51.308 0)  (effects (font (size 1.7 1.7)) )) (property "Footprint" "" (at 106.68 55.88 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Datasheet" "" (at 106.68 55.88 0) (hide yes) (effects (font (size 1.7 1.7)) )) (pin "1" (uuid "3d9f102a-4f29-55a1-b2aa-b9a4dc668e52")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR013") (unit 1)))))
+(symbol (lib_id "power:GND") (at 106.68 78.74 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "25a9e3c7-ad9c-58c4-a002-fc003c806ce1") (property "Reference" "#PWR014" (at 106.68 75.438 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Value" "GND_GAS" (at 106.68 82.296 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Footprint" "" (at 106.68 78.74 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Datasheet" "" (at 106.68 78.74 0) (hide yes) (effects (font (size 1.6 1.6)) )) (pin "1" (uuid "45bef24c-0204-55c5-b0f1-847c51941919")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR014") (unit 1)))))
+(global_label "CO_WE_OUT" (shape passive) (at 96.52 66.04 180) (effects (font (size 1.4 1.4)) (justify right)) (uuid "20920ccc-318d-50e4-9776-c6d69a41cd67"))
+(text "medida del gas" (exclude_from_sim no) (at 76.2 67.183 0) (effects (font (size 1.8 1.8)  ) (justify right bottom)) (uuid "4dc9aba0-54df-5bb2-b9e8-69652c67d5a5"))
+(global_label "CO_AE_OUT" (shape passive) (at 96.52 68.58 180) (effects (font (size 1.4 1.4)) (justify right)) (uuid "f7aec9ff-4787-5c76-bef7-ead1b158e75b"))
+(text "electrodo auxiliar" (exclude_from_sim no) (at 76.2 69.723 0) (effects (font (size 1.8 1.8)  ) (justify right bottom)) (uuid "73028333-0d28-57a4-913b-3278a02e38c3"))
+(global_label "VREF_CO" (shape passive) (at 96.52 73.66 180) (effects (font (size 1.4 1.4)) (justify right)) (uuid "e3fc016f-be57-540e-b41b-380084f1f904"))
+(text "voltaje de referencia" (exclude_from_sim no) (at 76.2 74.803 0) (effects (font (size 1.8 1.8)  ) (justify right bottom)) (uuid "29265d80-f25a-5311-aeaa-e5cd0d0e5f02"))
+(no_connect (at 96.52 71.12) (uuid "b9002dea-46db-5808-9144-bac3698b4217"))
+(global_label "ADS1_RDY" (shape passive) (at 116.84 63.5 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "fb8c7599-c2df-5e9a-b42b-69e1c2c93630"))
+(text "sin uso: el cable no la lleva" (exclude_from_sim no) (at 137.16 64.643 0) (effects (font (size 1.8 1.8)  ) (justify left bottom)) (uuid "69bae9fa-43ec-5ee2-a170-1af98a1ec032"))
+(global_label "GAS_SCL" (shape passive) (at 116.84 68.58 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "3b4381b3-0214-5aaa-8918-ec50f4ccde4d"))
+(global_label "GAS_SDA" (shape passive) (at 116.84 71.12 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "85b188ef-1ca1-5615-aa31-3e0b90916819"))
+(text "I2C: reloj y datos" (exclude_from_sim no) (at 137.16 70.993 0) (effects (font (size 1.8 1.8)  ) (justify left bottom)) (uuid "a37983ce-ba53-54a6-ae5b-c8ba8145cc51"))
+(text "ADDR a tierra: dirección 0x48" (exclude_from_sim no) (at 142.24 81.788 0) (effects (font (size 1.8 1.8)  ) (justify left bottom)) (uuid "96166a9c-6239-5aec-b409-9d6cfeb4eaaf"))
+(symbol (lib_id "power:GND") (at 132.08 78.74 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "171517b4-84c4-505a-88d8-0ba141589ccc") (property "Reference" "#PWR015" (at 132.08 75.438 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Value" "GND_GAS" (at 132.08 82.296 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Footprint" "" (at 132.08 78.74 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Datasheet" "" (at 132.08 78.74 0) (hide yes) (effects (font (size 1.6 1.6)) )) (pin "1" (uuid "e15a02ee-45a7-56a0-8bf8-935af58fb32f")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR015") (unit 1)))))
+(symbol (lib_id "power:+3V3") (at 243.84 60.96 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "910cd3e4-75ad-5c55-a518-ec93b64cb698") (property "Reference" "#PWR016" (at 243.84 57.658 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Value" "3V3_ANA" (at 243.84 56.388 0)  (effects (font (size 1.7 1.7)) )) (property "Footprint" "" (at 243.84 60.96 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Datasheet" "" (at 243.84 60.96 0) (hide yes) (effects (font (size 1.7 1.7)) )) (pin "1" (uuid "36e2a07f-d2c1-5b3d-8abb-66dfd75f4acd")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR016") (unit 1)))))
+(symbol (lib_id "Device:C") (at 243.84 64.77 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8cdab2ef-b25f-524e-b6f4-9d277adf3009") (property "Reference" "C316" (at 246.634 63.373 0)  (effects (font (size 1.6 1.6)) (justify left))) (property "Value" "100n" (at 246.634 66.421 0)  (effects (font (size 1.6 1.6)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 243.84 64.77 0) (hide yes) (effects (font (size 1.6 1.6)) (justify left))) (property "Datasheet" "" (at 243.84 64.77 0) (hide yes) (effects (font (size 1.6 1.6)) (justify left))) (pin "1" (uuid "b8a5e18a-26b2-573a-9536-598a10b7b35b")) (pin "2" (uuid "6581dd0d-3b19-59d3-affc-959b56c344d1")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "C316") (unit 1)))))
+(symbol (lib_id "power:GND") (at 243.84 68.58 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ce0bb56d-ca95-597a-ba75-72531eb28044") (property "Reference" "#PWR017" (at 243.84 65.278 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Value" "GND_GAS" (at 243.84 72.136 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Footprint" "" (at 243.84 68.58 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Datasheet" "" (at 243.84 68.58 0) (hide yes) (effects (font (size 1.6 1.6)) )) (pin "1" (uuid "903830eb-ae5c-5157-bbd5-29a36553e520")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR017") (unit 1)))))
+(text "Conversor de H2S" (exclude_from_sim no) (at 14.732 105.41 0) (effects (font (size 2.7 2.7) (bold yes) ) (justify left bottom)) (uuid "bb7aab35-064d-5264-9eb3-55e801805fc4"))
+(symbol (lib_id "Analog_ADC:ADS1115IDGS") (at 106.68 133.35 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "51caae98-4776-5ab9-87aa-ea1f761bec40") (property "Reference" "U323" (at 117.856 122.428 0)  (effects (font (size 1.6 1.6)) )) (property "Value" "ADS1115 (0x49)" (at 93.472 146.05 0)  (effects (font (size 1.6 1.6)) )) (property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm" (at 106.68 133.35 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Datasheet" "" (at 106.68 133.35 0) (hide yes) (effects (font (size 1.6 1.6)) )) (pin "1" (uuid "ca5f566e-86c9-51c6-a5c4-c4fbcd269ec4")) (pin "2" (uuid "2beb3ffd-b160-5b62-a7c7-0b6ba6d2f79f")) (pin "3" (uuid "d62a2a2e-55f2-574c-967a-65d9902fc62d")) (pin "4" (uuid "80be1752-2f24-5f6f-a986-738cedd53090")) (pin "5" (uuid "dbbe1ec2-1ff0-5a7d-8467-1a21188db705")) (pin "6" (uuid "400904d3-24c9-5bd5-9829-3ddff9b5eabf")) (pin "7" (uuid "07438ce5-436f-5ae2-9e79-a0a90075ca53")) (pin "8" (uuid "d5da3751-2738-519e-9d1e-d6a4c733117a")) (pin "9" (uuid "266f9dea-78f9-54d3-a491-f39e1cae60b9")) (pin "10" (uuid "ad41f338-8053-5cf8-90a0-2681dc6dc231")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "U323") (unit 1)))))
+(symbol (lib_id "power:+3V3") (at 106.68 120.65 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7ad0ed88-97d1-507c-b784-a025fe8fdc75") (property "Reference" "#PWR018" (at 106.68 117.348 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Value" "3V3_ANA" (at 106.68 116.078 0)  (effects (font (size 1.7 1.7)) )) (property "Footprint" "" (at 106.68 120.65 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Datasheet" "" (at 106.68 120.65 0) (hide yes) (effects (font (size 1.7 1.7)) )) (pin "1" (uuid "8a1819bb-7cf4-5947-a63b-38bc35e03c77")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR018") (unit 1)))))
+(symbol (lib_id "power:GND") (at 106.68 143.51 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a95bb489-fbe7-5b95-8348-ad9b63873614") (property "Reference" "#PWR019" (at 106.68 140.208 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Value" "GND_GAS" (at 106.68 147.066 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Footprint" "" (at 106.68 143.51 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Datasheet" "" (at 106.68 143.51 0) (hide yes) (effects (font (size 1.6 1.6)) )) (pin "1" (uuid "7a4f8481-e9af-52fb-a27f-754d26af68ea")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR019") (unit 1)))))
+(global_label "H2S_WE_OUT" (shape passive) (at 96.52 130.81 180) (effects (font (size 1.4 1.4)) (justify right)) (uuid "55d13b6d-a250-5a7c-a15a-77fe1fe007d9"))
+(text "medida del gas" (exclude_from_sim no) (at 76.2 131.953 0) (effects (font (size 1.8 1.8)  ) (justify right bottom)) (uuid "50a49006-95cf-5a98-983d-5cbe30785760"))
+(global_label "H2S_AE_OUT" (shape passive) (at 96.52 133.35 180) (effects (font (size 1.4 1.4)) (justify right)) (uuid "a5af2d5e-6e61-5218-877a-549de548e0c5"))
+(text "electrodo auxiliar" (exclude_from_sim no) (at 76.2 134.493 0) (effects (font (size 1.8 1.8)  ) (justify right bottom)) (uuid "86907fb7-448e-5c60-b093-eacc5b1a5f70"))
+(global_label "VREF_H2S" (shape passive) (at 96.52 138.43 180) (effects (font (size 1.4 1.4)) (justify right)) (uuid "8f389439-f708-5797-962f-21044e7b5aba"))
+(text "voltaje de referencia" (exclude_from_sim no) (at 76.2 139.573 0) (effects (font (size 1.8 1.8)  ) (justify right bottom)) (uuid "0d1abdae-b6e6-50f9-9a26-2b5c34061db7"))
+(no_connect (at 96.52 135.89) (uuid "71106c76-4984-53cf-a573-78a011122f1a"))
+(global_label "ADS2_RDY" (shape passive) (at 116.84 128.27 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "4a6a0763-7cd0-51ff-9106-22477854c873"))
+(text "sin uso: el cable no la lleva" (exclude_from_sim no) (at 137.16 129.413 0) (effects (font (size 1.8 1.8)  ) (justify left bottom)) (uuid "ceb935d2-50e9-5783-a22c-7632cf107a44"))
+(global_label "GAS_SCL" (shape passive) (at 116.84 133.35 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "506a0472-14e1-5b18-8161-a6354c6d2bf5"))
+(global_label "GAS_SDA" (shape passive) (at 116.84 135.89 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "17f27531-7c85-5d97-9185-67bafa6bc8dc"))
+(text "I2C: reloj y datos" (exclude_from_sim no) (at 137.16 135.763 0) (effects (font (size 1.8 1.8)  ) (justify left bottom)) (uuid "dd641f18-7b02-5c61-96ab-5cf2b86b3f55"))
+(text "ADDR a 3.3 V: dirección 0x49" (exclude_from_sim no) (at 142.24 146.558 0) (effects (font (size 1.8 1.8)  ) (justify left bottom)) (uuid "353e19bc-e548-5af1-92e8-a94ca8a1a87e"))
+(symbol (lib_id "power:+3V3") (at 132.08 143.51 180)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ff735a4b-3c65-56a1-bbe9-563a011e8960") (property "Reference" "#PWR020" (at 132.08 140.208 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Value" "3V3_ANA" (at 132.08 148.336 0)  (effects (font (size 1.7 1.7)) )) (property "Footprint" "" (at 132.08 143.51 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Datasheet" "" (at 132.08 143.51 0) (hide yes) (effects (font (size 1.7 1.7)) )) (pin "1" (uuid "8aeeacb7-17ab-5255-b480-80a1d08ad44f")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR020") (unit 1)))))
+(symbol (lib_id "power:+3V3") (at 243.84 125.73 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6d4aa186-4536-51ab-a6d1-4626a2bbaaa5") (property "Reference" "#PWR021" (at 243.84 122.428 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Value" "3V3_ANA" (at 243.84 121.158 0)  (effects (font (size 1.7 1.7)) )) (property "Footprint" "" (at 243.84 125.73 0) (hide yes) (effects (font (size 1.7 1.7)) )) (property "Datasheet" "" (at 243.84 125.73 0) (hide yes) (effects (font (size 1.7 1.7)) )) (pin "1" (uuid "1d4f98c6-737e-5e2c-a98b-39182a459bce")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR021") (unit 1)))))
+(symbol (lib_id "Device:C") (at 243.84 129.54 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cc45e3a9-4d39-54a7-bef0-a79271b1c567") (property "Reference" "C326" (at 246.634 128.143 0)  (effects (font (size 1.6 1.6)) (justify left))) (property "Value" "100n" (at 246.634 131.191 0)  (effects (font (size 1.6 1.6)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 243.84 129.54 0) (hide yes) (effects (font (size 1.6 1.6)) (justify left))) (property "Datasheet" "" (at 243.84 129.54 0) (hide yes) (effects (font (size 1.6 1.6)) (justify left))) (pin "1" (uuid "1e2976fa-2d69-56c2-8f76-1c3890bf6f30")) (pin "2" (uuid "9ed0d679-545f-502b-b1c3-100b27f482be")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "C326") (unit 1)))))
+(symbol (lib_id "power:GND") (at 243.84 133.35 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "62189cb5-c247-5e59-b739-9dcbc6c27f6a") (property "Reference" "#PWR022" (at 243.84 130.048 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Value" "GND_GAS" (at 243.84 136.906 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Footprint" "" (at 243.84 133.35 0) (hide yes) (effects (font (size 1.6 1.6)) )) (property "Datasheet" "" (at 243.84 133.35 0) (hide yes) (effects (font (size 1.6 1.6)) )) (pin "1" (uuid "4bad20c9-01ab-59ba-b1b3-e8d56e16d991")) (instances (project "placa_gases" (path "/c69ecaa3-9ea1-5ec5-b35f-075e035f6e04/00cd2fbf-fd3e-5dc4-beeb-bd0d7328e145" (reference "#PWR022") (unit 1)))))
+(wire (pts (xy 116.84 73.66) (xy 132.08 73.66)) (stroke (width 0.3) (type default)) (uuid "052adf55-6251-5844-b636-86d55f649620"))
+(wire (pts (xy 132.08 73.66) (xy 132.08 78.74)) (stroke (width 0.3) (type default)) (uuid "cc089791-164d-59f6-8331-2490f795c059"))
+(wire (pts (xy 116.84 138.43) (xy 132.08 138.43)) (stroke (width 0.3) (type default)) (uuid "af63f06e-67b1-5d13-b45f-6c79abb920df"))
+(wire (pts (xy 132.08 138.43) (xy 132.08 143.51)) (stroke (width 0.3) (type default)) (uuid "0f0ad7a9-14ca-5d79-b0d6-bcacd7b44a9b"))
+)

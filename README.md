@@ -11,7 +11,7 @@ Dos placas diseñadas en KiCad 10 para un dron que mide gases e ilumina y fotogr
 | **Integrada**: energía, luces y microcontrolador STM32G474 | [Abrir en KiCanvas](https://kicanvas.org/?repo=https://github.com/GustavMachine/dron-inspeccion-electronica/tree/main/placa_integrada) | [Esquemático](placa_integrada/Esquematico.pdf) · [PCB, cara superior](placa_integrada/PCB_cara_superior.pdf) · [PCB, cara inferior](placa_integrada/PCB_cara_inferior.pdf) |
 | **Gases**: CO, H₂S, CH₄, CO₂, temperatura y humedad | [Abrir en KiCanvas](https://kicanvas.org/?repo=https://github.com/GustavMachine/dron-inspeccion-electronica/tree/main/placa_gases) | [Esquemático](placa_gases/Esquematico.pdf) · [PCB, cara superior](placa_gases/PCB_cara_superior.pdf) · [PCB, cara inferior](placa_gases/PCB_cara_inferior.pdf) |
 
-En KiCanvas se abre primero el PCB. El icono de carpeta muestra las hojas del esquemático; en la placa integrada, la hoja 1 es un mapa de todas las demás. Para ver los datos de una pieza en el esquemático, hacer doble clic sobre ella.
+En KiCanvas se abre primero el PCB. El icono de carpeta muestra las hojas del esquemático; la hoja 1 es un mapa de todas las demás. Para ver los datos de una pieza en el esquemático, hacer doble clic sobre ella.
 
 KiCanvas todavía no muestra la lista de redes de los archivos de KiCad 10.
 
@@ -32,8 +32,7 @@ KiCanvas todavía no muestra la lista de redes de los archivos de KiCad 10.
 Se necesita KiCad 10.
 
 - **Integrada:** `placa_integrada/placa_integrada.kicad_pro`.
-- **Gases, PCB:** `placa_gases/placa_gases.kicad_pro`.
-- **Gases, esquemático:** `placa_gases/placa_gases_redibujada.kicad_pro`. Es el mismo circuito del PCB, redibujado para que se entienda. No usarlo para actualizar el PCB, porque los nombres de sus conexiones internas son distintos.
+- **Gases:** `placa_gases/placa_gases.kicad_pro`.
 
 Los archivos `.step` son los modelos 3D de cada placa y se pueden abrir en Autodesk Viewer.
 
@@ -41,5 +40,5 @@ Los archivos `.step` son los modelos 3D de cada placa y se pueden abrir en Autod
 
 - KiCad: 0 errores de reglas y 0 pistas sin conectar en las dos placas. Eso indica que se cumplen las reglas de diseño, **no que el circuito funcione**.
 - Antes de fabricar la de gases: elegir los zócalos de los sensores y corregir su taladro, que hoy es estimado.
-- Placa integrada: el esquemático y el PCB tienen las mismas 236 piezas y las mismas conexiones. Quedan 2 avisos en KiCad: las señales ADS1_RDY y ADS2_RDY llegan al microcontrolador, pero el cable de la placa de gases no las lleva.
+- En cada placa, el esquemático y el PCB tienen las mismas piezas (236 en la integrada y 55 en la de gases) y las mismas conexiones. Quedan 2 avisos en KiCad por placa: las señales ADS1_RDY y ADS2_RDY salen de la placa de gases y tienen su pata en el microcontrolador, pero el cable entre placas no las lleva.
 - Falta una revisión manual completa de las dos placas.
