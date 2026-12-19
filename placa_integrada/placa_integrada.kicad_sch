@@ -1,180 +1,51 @@
-(kicad_sch
-  (version 20251024)
-  (generator "eeschema")
-  (generator_version "10.0")
-  (uuid "3c63eeba-33f9-43e3-a1ce-ad007b5fa145")
-  (paper "A4")
-  (lib_symbols)
-  (sheet
-    (at 25.4 50.8)
-    (size 50.8 25.4)
-    (fields_autoplaced yes)
-    (stroke
-      (width 0.1524)
-      (type solid))
-    (fill
-      (color 0 0 0 0))
-    (uuid "3aa813b4-d80c-4cb4-a0e0-27c4bd823793")
-    (property
-      "Sheetname"
-      "Entrada"
-      (at 25.4 50 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left bottom)))
-    (property
-      "Sheetfile"
-      "entrada.kicad_sch"
-      (at 25.4 76.8 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left top)))
-    (instances
-      (project
-        "placa_integrada"
-        (path
-          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
-          (page "2")))))
-  (sheet
-    (at 88.9 50.8)
-    (size 50.8 25.4)
-    (fields_autoplaced yes)
-    (stroke
-      (width 0.1524)
-      (type solid))
-    (fill
-      (color 0 0 0 0))
-    (uuid "62aae07f-3ac0-4cb4-9abf-8f9e5dedff7a")
-    (property
-      "Sheetname"
-      "Rieles"
-      (at 88.9 50 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left bottom)))
-    (property
-      "Sheetfile"
-      "rieles.kicad_sch"
-      (at 88.9 76.8 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left top)))
-    (instances
-      (project
-        "placa_integrada"
-        (path
-          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
-          (page "3")))))
-  (sheet
-    (at 152.4 50.8)
-    (size 50.8 25.4)
-    (fields_autoplaced yes)
-    (stroke
-      (width 0.1524)
-      (type solid))
-    (fill
-      (color 0 0 0 0))
-    (uuid "80697a27-0e5d-4937-85b1-75980fdc8af5")
-    (property
-      "Sheetname"
-      "Gases"
-      (at 152.4 50 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left bottom)))
-    (property
-      "Sheetfile"
-      "gases.kicad_sch"
-      (at 152.4 76.8 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left top)))
-    (instances
-      (project
-        "placa_integrada"
-        (path
-          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
-          (page "4")))))
-  (sheet
-    (at 215.9 50.8)
-    (size 50.8 25.4)
-    (fields_autoplaced yes)
-    (stroke
-      (width 0.1524)
-      (type solid))
-    (fill
-      (color 0 0 0 0))
-    (uuid "fa5b9149-321c-43f9-8795-02a1cc353561")
-    (property
-      "Sheetname"
-      "Estroboscopio"
-      (at 215.9 50 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left bottom)))
-    (property
-      "Sheetfile"
-      "estroboscopio.kicad_sch"
-      (at 215.9 76.8 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left top)))
-    (instances
-      (project
-        "placa_integrada"
-        (path
-          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
-          (page "5")))))
-  (sheet
-    (at 279.4 50.8)
-    (size 50.8 25.4)
-    (fields_autoplaced yes)
-    (stroke
-      (width 0.1524)
-      (type solid))
-    (fill
-      (color 0 0 0 0))
-    (uuid "4cdf34c3-18f7-4d60-a53c-55db4b7dbb80")
-    (property
-      "Sheetname"
-      "MCU"
-      (at 279.4 50 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left bottom)))
-    (property
-      "Sheetfile"
-      "mcu.kicad_sch"
-      (at 279.4 76.8 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left top)))
-    (instances
-      (project
-        "placa_integrada"
-        (path
-          "/3c63eeba-33f9-43e3-a1ce-ad007b5fa145"
-          (page "6")))))
-  (text
-    "Placa integrada del dron: entrada 6S, rieles, gases, estroboscopio y MCU"
-    (exclude_from_sim no)
-    (at 25.4 30 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left))
-    (uuid "f4507c15-1a01-4210-8348-4c7613998c62"))
-  (sheet_instances
-    (path
-      "/"
-      (page "1"))))
+(kicad_sch (version 20251024) (generator "eeschema") (generator_version "10.0") (uuid "694bfe7d-e2a1-507b-86b0-cec88418b24f") (paper "A4")
+(title_block (title "Placa integrada del dron") (date "2026-12-19") (rev "4") (comment 1 "Rediseño 2026 asistido por IA. Placa no fabricada ni probada."))
+(lib_symbols )
+(text "Placa integrada del dron" (exclude_from_sim no) (at 12.7 22.86 0) (effects (font (size 6 6) (bold yes) ) (justify left bottom)) (uuid "bd800960-c836-597e-af92-3d4c9b79d148"))
+(text "Reparte la energía, controla luces y cámaras, y comunica los sensores con la computadora." (exclude_from_sim no) (at 12.7 32.512 0) (effects (font (size 2.5 2.5)  ) (justify left bottom)) (uuid "6565a577-ef1c-5443-8ce5-0d61d600bc59"))
+(text "1. Energía" (exclude_from_sim no) (at 12.7 46.99 0) (effects (font (size 3.2 3.2) (bold yes) (color 60 110 180 1)) (justify left bottom)) (uuid "a81e1147-def1-5508-a170-2d40fa3d63cb"))
+(sheet (at 12.7 52.07) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "3efd53d1-8eb4-5250-8057-396007058243") (property "Sheetname" "Entrada" (at 15.24 60.706 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "entrada.kicad_sch" (at 15.24 74.93 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "2")))))
+(text "Protege y mide los 24 V" (exclude_from_sim no) (at 15.24 67.818 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "8c0ba23b-da76-59c9-a805-28e9f473e3e7"))
+(sheet (at 12.7 75.184) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "13709793-1b1d-585f-8a3e-36c65c257d7f") (property "Sheetname" "Bus 24 V" (at 15.24 83.82 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "fusibles_a.kicad_sch" (at 15.24 98.044 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "3")))))
+(text "Bus principal y luces" (exclude_from_sim no) (at 15.24 90.932 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "0179e5e4-24c2-59de-8424-8a86b87d0210"))
+(sheet (at 12.7 98.298) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "9c18bd1a-4125-58c1-ab08-d8080960fae3") (property "Sheetname" "LiDAR y vent." (at 15.24 106.934 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "fusibles_b.kicad_sch" (at 15.24 121.158 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "4")))))
+(text "Fusibles de salida" (exclude_from_sim no) (at 15.24 114.046 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "f7b4a354-4c13-5f0a-8118-9ee1fc061cde"))
+(text "2. Reguladores" (exclude_from_sim no) (at 83.82 46.99 0) (effects (font (size 3.2 3.2) (bold yes) (color 60 110 180 1)) (justify left bottom)) (uuid "832eeb4d-35a7-5dde-96fd-c0e29f198b4c"))
+(sheet (at 83.82 52.07) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "d0b7317a-ab6f-5dfa-9711-8e9cae392a19") (property "Sheetname" "Radio 5 V" (at 86.36 60.706 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "radio_5v.kicad_sch" (at 86.36 74.93 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "5")))))
+(text "Para la radio" (exclude_from_sim no) (at 86.36 67.818 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "015cbefd-df29-5467-8021-2b69bf5ed6c0"))
+(sheet (at 83.82 75.184) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "c47feb38-8a2b-5424-9526-e559f06b79af") (property "Sheetname" "5 V y 3.3 V" (at 86.36 83.82 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "logica_5v_3v3.kicad_sch" (at 86.36 98.044 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "6")))))
+(text "Sensores y control" (exclude_from_sim no) (at 86.36 90.932 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "22907d58-33c5-5ea6-8b91-da94e445bdcf"))
+(sheet (at 83.82 98.298) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "aba15ada-77ab-593c-95ae-90dec2593445") (property "Sheetname" "Cámaras 5 V" (at 86.36 106.934 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "camaras_5v.kicad_sch" (at 86.36 121.158 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "7")))))
+(text "Para las 4 cámaras" (exclude_from_sim no) (at 86.36 114.046 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "a87aebcb-b8c0-5bfa-b1e9-e0b0505eb760"))
+(text "3. Control" (exclude_from_sim no) (at 154.94 46.99 0) (effects (font (size 3.2 3.2) (bold yes) (color 60 110 180 1)) (justify left bottom)) (uuid "83520f13-c778-5e4f-bca3-092b8fb50d01"))
+(sheet (at 154.94 52.07) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "8798795f-f814-5559-95dd-312946b0e999") (property "Sheetname" "MCU" (at 157.48 60.706 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "mcu.kicad_sch" (at 157.48 74.93 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "8")))))
+(text "STM32G474" (exclude_from_sim no) (at 157.48 67.818 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "97ba487f-fdcc-5748-bb4c-c48410bac07b"))
+(sheet (at 154.94 75.184) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "f49b9ced-140a-5399-902a-ed8a35e04a72") (property "Sheetname" "Apoyo" (at 157.48 83.82 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "mcu_apoyo.kicad_sch" (at 157.48 98.044 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "9")))))
+(text "Cristal, programación" (exclude_from_sim no) (at 157.48 90.932 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "df856cbe-2176-506c-850a-02e38c9db82d"))
+(sheet (at 154.94 98.298) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "bed65bd3-8449-546c-b22c-7e664040909e") (property "Sheetname" "Datos" (at 157.48 106.934 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "datos.kicad_sch" (at 157.48 121.158 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "10")))))
+(text "CAN, Jetson, I2C, gases" (exclude_from_sim no) (at 157.48 114.046 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "5f16ebb2-d1eb-51a7-a3c8-ed656edb83ee"))
+(text "4. Salidas" (exclude_from_sim no) (at 226.06 46.99 0) (effects (font (size 3.2 3.2) (bold yes) (color 60 110 180 1)) (justify left bottom)) (uuid "8299e7e5-30a2-57b3-9d04-a7703a972535"))
+(sheet (at 226.06 52.07) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "d4985942-5064-5fb2-98a9-e3e583a3b809") (property "Sheetname" "Cámaras" (at 228.6 60.706 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "camaras.kicad_sch" (at 228.6 74.93 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "11")))))
+(text "Disparo y 5 V" (exclude_from_sim no) (at 228.6 67.818 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "28106fce-f282-5652-bcb9-d96f392ce818"))
+(sheet (at 226.06 75.184) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "bb59079b-eaf0-5186-a0b2-a62335a10012") (property "Sheetname" "Luz 1-2" (at 228.6 83.82 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "luces_12.kicad_sch" (at 228.6 98.044 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "12")))))
+(text "Destello" (exclude_from_sim no) (at 228.6 90.932 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "3f424ca2-f528-5cc4-bd8f-19ec9ec12366"))
+(sheet (at 226.06 98.298) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "15aeb1f8-2ffa-5496-80ec-d424a81654bc") (property "Sheetname" "Luz 3-4" (at 228.6 106.934 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "luces_34.kicad_sch" (at 228.6 121.158 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "13")))))
+(text "Destello" (exclude_from_sim no) (at 228.6 114.046 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "d3d9ef05-639f-56c9-aee3-bc0b7665133d"))
+(sheet (at 226.06 121.412) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "e3f66f49-e0e1-5d1d-aabd-cbcd08c71207") (property "Sheetname" "Luz 5" (at 228.6 130.048 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "luz_5.kicad_sch" (at 228.6 144.272 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "14")))))
+(text "Destello y 12 V" (exclude_from_sim no) (at 228.6 137.16 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "551ab488-7332-57b4-ac35-f072426e0419"))
+(sheet (at 226.06 144.526) (size 57.15 19.304) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.35) (type solid)) (fill (color 0 0 0 0)) (uuid "018ecefe-b734-56c4-8e55-8a005ff06da4") (property "Sheetname" "Navegación" (at 228.6 153.162 0) (effects (font (size 3.2 3.2) (bold yes)) (justify left bottom))) (property "Sheetfile" "navegacion.kicad_sch" (at 228.6 167.386 0) (hide yes) (effects (font (size 1.2 1.2)) (justify left top))) (instances (project "placa_integrada" (path "/694bfe7d-e2a1-507b-86b0-cec88418b24f" (page "15")))))
+(text "2 luces continuas" (exclude_from_sim no) (at 228.6 160.274 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "f8442595-0cfe-5730-956f-23f5e966790b"))
+(polyline (pts (xy 71.12 84.836) (xy 82.55 84.836)) (stroke (width 0.8) (type solid) (color 60 110 180 1)) (fill (type none)) (uuid "b2109c30-65ac-5414-b802-dc0784d375e8"))
+(polyline (pts (xy 79.502 82.55) (xy 82.55 84.836) (xy 79.502 87.122)) (stroke (width 0.8) (type solid) (color 60 110 180 1)) (fill (type none)) (uuid "4a27a82a-4c65-5e73-9250-a98447c3c8c6"))
+(polyline (pts (xy 142.24 84.836) (xy 153.67 84.836)) (stroke (width 0.8) (type solid) (color 60 110 180 1)) (fill (type none)) (uuid "52d273ae-a161-56b8-9c39-c16fd740b3df"))
+(polyline (pts (xy 150.622 82.55) (xy 153.67 84.836) (xy 150.622 87.122)) (stroke (width 0.8) (type solid) (color 60 110 180 1)) (fill (type none)) (uuid "065a5e2d-d0fb-5957-b7df-c0595cc2a25d"))
+(polyline (pts (xy 213.36 84.836) (xy 224.79 84.836)) (stroke (width 0.8) (type solid) (color 60 110 180 1)) (fill (type none)) (uuid "5ac62960-233e-5fda-a859-6efe1880530c"))
+(polyline (pts (xy 221.742 82.55) (xy 224.79 84.836) (xy 221.742 87.122)) (stroke (width 0.8) (type solid) (color 60 110 180 1)) (fill (type none)) (uuid "5263af8b-bf29-5b78-a2a9-1fe6e1d2248f"))
+(text "Cómo leerlo" (exclude_from_sim no) (at 12.7 132.08 0) (effects (font (size 2.8 2.8) (bold yes) ) (justify left bottom)) (uuid "76681cfa-85c1-5e75-9f05-3897d257c5f1"))
+(text "Las columnas siguen el recorrido: 24 V, luego 5 V y 3.3 V," (exclude_from_sim no) (at 12.7 140.716 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "d3692710-7440-5415-a110-1f7fa4eb209c"))
+(text "después el control y al final las salidas." (exclude_from_sim no) (at 12.7 147.574 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "ba5c9ae4-0639-537b-84b4-0f0e1e499c96"))
+(text "Abra cada hoja desde el icono de la carpeta." (exclude_from_sim no) (at 12.7 154.432 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "7e7929fa-c316-556f-b626-dbbfc2e31ea2"))
+(text "Doble clic en una pieza muestra sus datos." (exclude_from_sim no) (at 12.7 161.29 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "e1e2ce6c-2bca-58c4-81d8-6116a4cf98d5"))
+(text "Un mismo nombre en dos hojas es la misma conexión." (exclude_from_sim no) (at 12.7 168.148 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "05acfdb4-e76f-5f5c-9d55-871535021dd6"))
+(text "La placa de gases es otra tarjeta, con su propio esquemático." (exclude_from_sim no) (at 12.7 175.006 0) (effects (font (size 2 2)  ) (justify left bottom)) (uuid "d4e1aa5c-f307-5702-98ea-2496362e78ff"))
+(sheet_instances (path "/" (page "1"))))
